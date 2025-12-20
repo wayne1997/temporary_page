@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- minify -->
+    <link href="https://unpkg.com/nes.css@2.3.0/css/nes.min.css" rel="stylesheet" />
+    <!-- latest -->
+    <link href="https://unpkg.com/nes.css@latest/css/nes.min.css" rel="stylesheet" />
+    <!-- core style only -->
+    <link href="https://unpkg.com/nes.css/css/nes-core.min.css" rel="stylesheet" />
+    
+    <!--Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <title>Alexander Chiriboga</title>
+
+    <style>
+        #tsparticles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background-color: #000000;
+        }
+        .content {
+            color: white;
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            margin-top: 20%;
+            padding-left: 20%;
+            padding-right: 20%;
+        }
+        .message.-left {
+            display: flex;
+            align-items: center; 
+            gap: 20px; 
+        }
+
+        .nes-bcrikko {
+            flex-shrink: 0;
+            margin-bottom: 10px;
+        }
+        .social-container{
+            margin-top: 20px;
+        }
+        .nes-icon:hover{
+            transform: scale(2.7);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="tsparticles"></div>
+    <div class="content">
+
+        <div class="nes-container is-dark">
+            <div>
+                <h1>404: NOT FOUND!</h1>
+            </div>
+            <div class="nes-container is-dark">
+                <div class="message-list">
+                    <div class="message -left">
+                        <i class="nes-bcrikko"></i>
+                        <div class="nes-balloon from-left is-dark">
+                            <p>My content is in another webpage!</p>
+                            <p>Please wait while I defeat the bugs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-container">
+                <p>Social Networks</p>
+                <section class="icon-list">
+                    <a href="https://github.com/wayne1997" target="_blank">
+                        <i class="nes-icon github is-medium"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/waynealex19" target="_blank">
+                        <i class="nes-icon linkedin is-medium"></i>
+                    </a>
+                    <a href="https://www.threads.com/@alex_chiri79" target="_blank">
+                        <i class="nes-icon instagram is-medium"></i>
+                    </a>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+    <script>
+        tsParticles.load("tsparticles", {
+            fpsLimit: 60,
+            particles: {
+                number: {
+                    value: 80,
+                    density: {
+                        enable: true,
+                        area: 800
+                    }
+                },
+                color: {
+                    value: "#ffffff"
+                },
+                shape: {
+                    type: "circle"
+                },
+                opacity: {
+                    value: 0.5,
+                    random: false
+                },
+                size: {
+                    value: 3,
+                    random: true
+                },
+                move: {
+                    enable: true,
+                    speed: 3,
+                    direction: "none",
+                    random: false,
+                    straight: false,
+                    outModes: {
+                        default: "bounce"
+                    }
+                }
+            },
+            interactivity: {
+                events: {
+                    onHover: {
+                        enable: true,
+                        mode: "repulse" // Efecto al pasar el ratón (aleja puntos)
+                    },
+                    onClick: {
+                        enable: true,
+                        mode: "push" // Efecto al clickar (añade puntos)
+                    }
+                },
+                modes: {
+                    repulse: {
+                        distance: 100,
+                        duration: 0.4
+                    },
+                    push: {
+                        quantity: 4
+                    }
+                }
+            },
+            detectRetina: true
+        });
+    </script>
+</body>
+
+</html>
